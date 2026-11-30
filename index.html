@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Patrick Bastard | Backend / AI / Video Games</title>
+		<title>Patrick Bastard | CFD / Scientific ML / Software Engineering</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -27,14 +27,13 @@
 							<div class="inner">
 								<h1>Patrick Bastard</h1>
 								<p>
-									Backend Developer • AI / Machine Learning • Video Games (Junior)<br />
-									Based in Seoul, South Korea
+									Computational Fluid Dynamics • Scientific ML • Software Engineering<br />
+									Based in Rennes, France
 								</p>
 
 								<ul class="actions">
 									<li><a href="https://github.com/Lilixe" target="_blank" class="button primary">GitHub</a></li>
 									<li><a href="https://www.linkedin.com/in/p-bastard/" target="_blank" class="button">LinkedIn</a></li>
-									<li><a href="https://job-matcher-lilixe.streamlit.app" target="_blank" class="button">Job Matcher Website Demo</a></li>
 								</ul>
 
 								<p style="margin-top: 1em;">
@@ -66,12 +65,16 @@
 								</p>
 
 								<p>
-									I focus on building backend systems, automation pipelines, and data-driven applications.
-									I enjoy working on projects involving APIs, databases, web scraping, and machine learning fundamentals.
+									I combine a software and machine learning background with hands-on
+									<b>computational fluid dynamics</b>: I independently designed a jet-powered delta-wing
+									RC aircraft, validated almost entirely by OpenFOAM simulation, from external
+									aerodynamics to intake flow, flight dynamics, flutter and thermal analysis.
 								</p>
 
 								<p>
-									I am currently looking for opportunities in <b>backend development</b>, <b>AI/ML</b>, or <b>video games</b>.
+									I am preparing to pursue a <b>Master's degree in CFD</b> in Korea, with a focus on
+									high-fidelity simulation and <b>physics-informed / data-driven flow modeling</b>.
+									I also build backend systems and data pipelines.
 								</p>
 
 								<p>
@@ -84,28 +87,32 @@
 							<article id="projects">
 								<h2 class="major">Projects</h2>
 
-								<h3>Job Match Dashboard</h3>
+								<h3>Jet-Powered Delta-Wing RC Aircraft — CFD-Driven Design</h3>
 								<p>
-									A full-stack job scraping and matching platform that scrapes job postings from <b>Wanted Korea</b>,
-									extracts required skills from job descriptions, compares them to your own skill set, and ranks jobs
-									by match score. Includes a database-backed application tracker.
+									Complete aerodynamic and engineering design of a 2.0 m, 1.4 m-span jet-powered
+									delta-wing aircraft (50° leading-edge sweep, twin canted fins, caret intake,
+									140 N KingTech K-142G4 turbojet). Carried out independently over two months,
+									through ten design revisions; the external shape is now frozen and every discipline
+									is closed by simulation or analysis.
 								</p>
 
 								<p>
-									<b>Tech Stack:</b> Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL, Streamlit, Requests, BeautifulSoup
+									<b>Tech Stack:</b> OpenFOAM, Python, finite-element modal analysis, flight dynamics modeling
 								</p>
 
 								<ul>
-									<li>Scrapes job title, company, URL, and full job description.</li>
-									<li>Extracts skills using keyword pattern detection.</li>
-									<li>Computes a match score (%) between job requirements and user skills.</li>
-									<li>Stores jobs in database and tracks status (new / unfit / applied).</li>
-									<li>Allows resume PDF upload and automatic skill extraction.</li>
+									<li><b>External aerodynamics (OpenFOAM):</b> longitudinal polars from 0° to 21° angle of attack, sideslip derivatives at three incidences, and measured elevon effectiveness. No lift stall before 21°; neutral point and trimmed polars derived at the real CG.</li>
+									<li><b>Air intake:</b> distortion (DC60), pressure losses and spillage at 50 and 104 m/s; identified spillage-driven internal separation above 70 m/s and fitted a distortion law.</li>
+									<li><b>Propulsion integration:</b> full installed-thrust budget. Replacing an ejector with a direct nozzle cut internal drag from 37 N to 16 N and raised installed thrust from 86 N to 111 N.</li>
+									<li><b>Flight dynamics:</b> Dutch roll, spiral and short-period modes. Showed that adding fin area worsens Dutch roll damping, and sized the required yaw damper instead.</li>
+									<li><b>Structures &amp; aeroelasticity:</b> load cases and wing-box sizing; k-method flutter analysis with a margin of 4.7× the maximum speed.</li>
+									<li><b>Thermal:</b> exhaust-bay ventilation and radiative heating; a 35 g reflective liner reduces radiative coupling by a factor of 23.</li>
+									<li><b>Results:</b> 105 m/s (377 km/h) top speed in level flight, 4 g / 34 m sustained turn, 10.6 min endurance.</li>
 								</ul>
 
 								<ul class="actions">
-									<li><a href="https://job-matcher-lilixe.streamlit.app" target="_blank" class="button primary">Live Demo</a></li>
-									<li><a href="https://github.com/Lilixe/job-matcher" target="_blank" class="button">GitHub Repo</a></li>
+									<!-- TODO: replace with the URL of the aircraft repository -->
+									<li><a href="https://github.com/Lilixe/REPO-AVION" target="_blank" class="button primary">GitHub Repo</a></li>
 								</ul>
 
 								<hr />
@@ -153,6 +160,7 @@
 
 								<h3>Key Skills</h3>
 								<ul>
+									<li><b>CFD &amp; Simulation:</b> OpenFOAM, external aerodynamics, intake flows, flight dynamics, flutter (k-method), thermal analysis</li>
 									<li><b>Languages:</b> Python, C++, Java, C#, JavaScript</li>
 									<li><b>Backend:</b> FastAPI, REST APIs, SQLAlchemy, Web Scraping</li>
 									<li><b>Databases:</b> SQLite, PostgreSQL</li>
@@ -164,6 +172,7 @@
 								<ul>
 									<li>Google Data Analytics Professional Certificate (In Progress)</li>
 									<li>English Certification (C1 - ETS, Score 970)</li>
+									<li>TOEFL iBT (in preparation)</li>
 								</ul>
 							</article>
 
