@@ -1,0 +1,222 @@
+<!DOCTYPE HTML>
+<!--
+	Dimension by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Patrick Bastard | CFD / Scientific ML / Software Engineering</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="logo">
+							<span class="icon fa-code"></span>
+						</div>
+						<div class="content">
+							<div class="inner">
+								<h1>Patrick Bastard</h1>
+								<p>
+									Computational Fluid Dynamics • Scientific ML • Software Engineering<br />
+									Based in Rennes, France
+								</p>
+
+								<ul class="actions">
+									<li><a href="https://github.com/Lilixe" target="_blank" class="button primary">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/p-bastard/" target="_blank" class="button">LinkedIn</a></li>
+								</ul>
+
+								<p style="margin-top: 1em;">
+									<a href="assets/resume.pdf" target="_blank">Download Resume (PDF)</a>
+								</p>
+
+							</div>
+						</div>
+						<nav>
+							<ul>
+								<li><a href="#intro">Intro</a></li>
+								<li><a href="#projects">Projects</a></li>
+								<li><a href="#about">About</a></li>
+								<li><a href="#contact">Contact</a></li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Intro -->
+							<article id="intro">
+								<h2 class="major">Intro</h2>
+
+								<p>
+									Hello! My name is <b>Patrick Bastard</b>. I am a software engineer with a Master’s degree in
+									<b>Computer Science and Digital Imaging</b> from ESIR (France).
+								</p>
+
+								<p>
+									I have a software and machine learning background, and I discovered
+									<b>computational fluid dynamics</b> through a personal project: the design of a jet-powered
+									delta-wing RC aircraft in OpenFOAM. I am now building the theoretical foundations
+									(fluid mechanics, numerical methods) behind it.
+								</p>
+
+								<p>
+									I am preparing to pursue a <b>Master's degree in CFD</b> in Korea, with a focus on
+									high-fidelity simulation and <b>physics-informed / data-driven flow modeling</b>.
+									I also build backend systems and data pipelines.
+								</p>
+
+								<p>
+									<b>Location:</b> Seoul, South Korea<br />
+									<b>Work Authorization:</b> H-1 Visa (valid until Feb 2027)
+								</p>
+							</article>
+
+						<!-- Projects -->
+							<article id="projects">
+								<h2 class="major">Projects</h2>
+
+								<h3>Jet-Powered Delta-Wing RC Aircraft — CFD-Driven Design</h3>
+								<p>
+									Complete aerodynamic and engineering design of a 2.0 m, 1.4 m-span jet-powered
+									delta-wing aircraft (50° leading-edge sweep, twin canted fins, caret intake,
+									140 N KingTech K-142G4 turbojet). Carried out independently over two months,
+									through ten design revisions; the external shape is now frozen and every discipline
+									is closed by simulation or analysis.
+								</p>
+
+								<p>
+									<b>Tech Stack:</b> OpenFOAM, Python, finite-element modal analysis, flight dynamics modeling
+								</p>
+
+								<ul>
+									<li><b>External aerodynamics (OpenFOAM):</b> longitudinal polars from 0° to 21° angle of attack, sideslip derivatives at three incidences, and measured elevon effectiveness. No lift stall before 21°; neutral point and trimmed polars derived at the real CG.</li>
+									<li><b>Air intake:</b> distortion (DC60), pressure losses and spillage at 50 and 104 m/s; identified spillage-driven internal separation above 70 m/s and fitted a distortion law.</li>
+									<li><b>Propulsion integration:</b> full installed-thrust budget. Replacing an ejector with a direct nozzle cut internal drag from 37 N to 16 N and raised installed thrust from 86 N to 111 N.</li>
+									<li><b>Flight dynamics:</b> Dutch roll, spiral and short-period modes. Showed that adding fin area worsens Dutch roll damping, and sized the required yaw damper instead.</li>
+									<li><b>Structures &amp; aeroelasticity:</b> load cases and wing-box sizing; k-method flutter analysis with a margin of 4.7× the maximum speed.</li>
+									<li><b>Thermal:</b> exhaust-bay ventilation and radiative heating; a 35 g reflective liner reduces radiative coupling by a factor of 23.</li>
+									<li><b>Results:</b> 105 m/s (377 km/h) top speed in level flight, 4 g / 34 m sustained turn, 10.6 min endurance.</li>
+								</ul>
+
+								<ul class="actions">
+									<!-- TODO: replace with the URL of the aircraft repository -->
+									<li><a href="https://github.com/Lilixe/REPO-AVION" target="_blank" class="button primary">GitHub Repo</a></li>
+								</ul>
+
+								<hr />
+
+								<h3>NeuralNetwork (C++)</h3>
+								<p>
+									A neural network implementation written in C++ to demonstrate core machine learning concepts such as
+									forward propagation, backpropagation, and training on the MNIST dataset.
+								</p>
+
+								<p>
+									<b>Tech Stack:</b> C++, Neural Networks, MNIST
+								</p>
+
+								<ul>
+									<li>Feedforward neural network implementation.</li>
+									<li>Backpropagation algorithm and gradient-based training.</li>
+									<li>MNIST dataset loading and training pipeline.</li>
+								</ul>
+
+								<ul class="actions">
+									<li><a href="https://github.com/Lilixe/NeuralNetwork" target="_blank" class="button">GitHub Repo</a></li>
+								</ul>
+
+							</article>
+
+						<!-- About -->
+							<article id="about">
+								<h2 class="major">About</h2>
+
+								<p>
+									I am an engineer with a strong technical foundation in software development, computer vision,
+									and digital imaging. I enjoy building systems that combine backend logic, databases, and data processing.
+								</p>
+
+								<p>
+									My internship experience includes full-stack development in an industrial environment, where I worked
+									on tools to improve workflow organization and internal processes.
+								</p>
+
+								<p>
+									Outside of work, I actively build personal projects focused on automation, data extraction,
+									and AI fundamentals. I also practice problem-solving through coding challenges.
+								</p>
+
+								<h3>Key Skills</h3>
+								<ul>
+									<li><b>CFD (self-taught, project-based):</b> OpenFOAM simulation setup and post-processing; currently studying fluid mechanics, turbulence and finite-volume methods</li>
+									<li><b>Languages:</b> Python, C++, Java, C#, JavaScript</li>
+									<li><b>Backend:</b> FastAPI, REST APIs, SQLAlchemy, Web Scraping</li>
+									<li><b>Databases:</b> SQLite, PostgreSQL</li>
+									<li><b>AI / ML:</b> Neural Networks, Backpropagation, MNIST Training</li>
+									<li><b>Tools:</b> Git/GitHub, VS Code</li>
+								</ul>
+
+								<h3>Certification</h3>
+								<ul>
+									<li>Google Data Analytics Professional Certificate (In Progress)</li>
+									<li>English Certification (C1 - ETS, Score 970)</li>
+									<li>TOEFL iBT (in preparation)</li>
+								</ul>
+							</article>
+
+						<!-- Contact -->
+							<article id="contact">
+								<h2 class="major">Contact</h2>
+
+								<p>
+									If you'd like to contact me for opportunities, collaborations, or questions, feel free to reach out.
+								</p>
+
+								<ul>
+									<li><b>Email:</b> <a href="mailto:p.bastard684@laposte.net">p.bastard684@laposte.net</a></li>
+									<li><b>GitHub:</b> <a href="https://github.com/Lilixe" target="_blank">github.com/Lilixe</a></li>
+									<li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/p-bastard/" target="_blank">linkedin.com/in/p-bastard</a></li>
+									<li><b>Location:</b> Seoul, South Korea</li>
+								</ul>
+
+								<ul class="icons">
+									<li><a href="https://github.com/Lilixe" target="_blank" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+									<li><a href="https://www.linkedin.com/in/p-bastard/" target="_blank" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+								</ul>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<p class="copyright">
+							&copy; Patrick Bastard. Design: <a href="https://html5up.net" target="_blank">HTML5 UP</a>.
+						</p>
+					</footer>
+
+			</div>
+
+		<!-- BG -->
+			<div id="bg"></div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
